@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Sahil Kumar</title>
+</head>
+<body>
+
+  <header>
+    <h1>Contact Us</h1>
+    <p>Fill out the form below to send a message. Fields marked as required must be completed before submitting.</p>
+    <hr>
+  </header>
+
+  <main>
+    <form action="/submit-contact" method="post">
+      <p>
+        <label for="full-name">Full Name (Required):</label><br>
+        <input type="text" id="full-name" name="full_name" required>
+      </p>
+
+      <p>
+        <label for="email">Email Address (Required):</label><br>
+        <input type="email" id="email" name="email" required>
+      </p>
+
+      <p>
+        <label for="subject">Subject:</label><br>
+        <select id="subject" name="subject">
+          <option value="general">General Inquiry</option>
+          <option value="project">Project Collaboration</option>
+          <option value="support">Technical Support</option>
+          <option value="feedback">Website Feedback</option>
+        </select>
+      </p>
+
+      <p>
+        <label for="message">Message (Required, minimum 20 characters):</label><br>
+        <textarea id="message" name="message" rows="5" cols="40" minlength="20" required></textarea>
+      </p>
+
+      <fieldset>
+        <legend>How did you hear about us?</legend>
+        
+        <p>
+          <input type="radio" id="source-search" name="referral_source" value="search_engine">
+          <label for="source-search">Search Engine (Google, Bing)</label>
+        </p>
+
+        <p>
+          <input type="radio" id="source-social" name="referral_source" value="social_media">
+          <label for="source-social">Social Media (LinkedIn, Instagram)</label>
+        </p>
+
+        <p>
+          <input type="radio" id="source-friend" name="referral_source" value="friend_colleague">
+          <label for="source-friend">Friend or Colleague</label>
+        </p>
+
+        <p>
+          <input type="radio" id="source-github" name="referral_source" value="github">
+          <label for="source-github">GitHub Profile</label>
+        </p>
+      </fieldset>
+
+      <p>
+        <input type="checkbox" id="newsletter" name="subscribe_newsletter" value="yes">
+        <label for="newsletter">Subscribe to occasional updates and articles (Optional)</label>
+      </p>
+
+      <p>
+        <button type="submit">Send Message</button>
+      </p>
+    </form>
+  </main>
+
+  <footer>
+    <hr>
+    <p>&copy; 2026 Sahil Kumar. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

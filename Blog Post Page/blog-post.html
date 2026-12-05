@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A beginner-friendly guide explaining why semantic HTML structure matters before adding CSS to a web page.">
+  <title>Why Semantic HTML Matters Before You Add CSS | Sahil's Dev Notes</title>
+</head>
+<body>
+
+  <header>
+    <p><strong>Sahil's Dev Notes</strong></p>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="articles.html">All Articles</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <hr>
+  </header>
+
+  <main>
+    <article>
+      <header>
+        <h1>Why Semantic HTML Matters Before You Add CSS</h1>
+        <p>Published on <time datetime="2026-12-05">December 5, 2026</time> by Sahil Kumar</p>
+      </header>
+
+      <p>When beginners start building websites, the most common habit is wrapping every piece of text inside generic <code>&lt;div&gt;</code> and <code>&lt;span&gt;</code> tags and jumping straight into CSS. While that might look fine visually, it creates a messy foundation under the hood.</p>
+
+      <p>Writing <strong>semantic HTML first</strong> means choosing tags based on what the content <em>actually is</em>, not how you want it to look on screen.</p>
+
+      <figure>
+        <img src="semantic-layout.png" alt="Diagram showing a webpage divided into header, nav, main, article, and footer regions instead of generic div boxes" width="600">
+        <figcaption>A comparison between a generic div layout and a clean semantic HTML5 page structure.</figcaption>
+      </figure>
+
+      <h2>What Semantic Tags Actually Do</h2>
+      <p>Semantic elements give clear meaning to your document structure. When you use tags like <code>&lt;header&gt;</code>, <code>&lt;article&gt;</code>, and <code>&lt;footer&gt;</code>, three things happen automatically:</p>
+
+      <ul>
+        <li><strong>Better Accessibility:</strong> Screen readers use landmarks to let visually impaired users jump directly to the main content or navigation.</li>
+        <li><strong>Clearer Search Indexing:</strong> Search engines understand which text is the main post title versus a sidebar link.</li>
+        <li><strong>Easier Styling Later:</strong> You can target clean element selectors in CSS without inventing dozens of class names.</li>
+      </ul>
+
+      <blockquote>
+        <p>"The power of the Web is in its universality. Access by everyone regardless of disability is an essential aspect."</p>
+        <footer>— <cite>Tim Berners-Lee, W3C Director</cite></footer>
+      </blockquote>
+
+      <h2>Structuring Long-Form Content Properly</h2>
+      <p>If you are marking up a blog post, tutorial, or release note, follow a predictable hierarchy so readers can scan the page easily.</p>
+
+      <h3>1. Heading Hierarchy</h3>
+      <p>Use only one <code>&lt;h1&gt;</code> for the main title of the post. Break major topics into <code>&lt;h2&gt;</code> sections, and use <code>&lt;h3&gt;</code> for smaller sub-points inside those sections. Never skip from an <code>&lt;h1&gt;</code> directly to an <code>&lt;h4&gt;</code> just to get smaller text.</p>
+
+      <h3>2. Displaying Code Snippets</h3>
+      <p>For short tag names inside a sentence, wrap them in the <code>&lt;code&gt;</code> element. When sharing a multi-line block of code, wrap <code>&lt;code&gt;</code> inside a <code>&lt;pre&gt;</code> tag so spacing and indentation stay intact:</p>
+
+      <pre><code>&lt;article&gt;
+  &lt;h1&gt;Post Title&lt;/h1&gt;
+  &lt;p&gt;Your main content goes here.&lt;/p&gt;
+&lt;/article&gt;</code></pre>
+
+      <h2>Next Steps for Practice</h2>
+      <p>Before opening a stylesheet, try building a few pages using only structural markup. You can explore the official <a href="https://developer.mozilla.org/en-US/docs/Glossary/Semantics#semantics_in_html" target="_blank">MDN Web Docs guide on HTML semantics</a> or review the <a href="https://html.spec.whatwg.org/multipage/" target="_blank">WHATWG HTML Living Standard</a> to see all available text-level elements.</p>
+    </article>
+  </main>
+
+  <footer>
+    <hr>
+    <p>&copy; 2026 Sahil Kumar. Built with pure semantic HTML.</p>
+  </footer>
+
+</body>
+</html>
